@@ -1,0 +1,7 @@
+main features I want to accomplish with this mod
+1. Impliment track pans for the game that have a nice balance between real world and gameplayt expectations
+2. Create a way to add pan scoops to any vehicle that excepts the water resource
+3. Decide between managing the feature through the Career manager, Comms radio, f10 mod menu, or a mix of all
+4. Balance the feel of the mod with atleast 3 tiers of scoops, and have versions for both tender engines and tank engines, starting with tendered engines
+5. Eventually needs to have some kind of integration with DV Seasons for frozen pans
+6. Needs to have a damage system to prevent players from having the scoop down all the time, along with a way to implement a speed zone for too fast or too slow to function along with damaging the the unit itself and the engine (maybe integrating with body damage would be the easiest to implement)

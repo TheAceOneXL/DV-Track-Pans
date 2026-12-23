@@ -2,6 +2,19 @@
 //Trackpan test parameters. Location: Track north of SM, the fast bit.
 //classes work by having a base to build objects from. structure and behavoir.
 using UnityEngine;
+using UnityModManagerNet;
+
+namespace DVTrackPans
+{
+    public static class Main
+    {
+        public static bool Load(UnityModManager.ModEntry modEntry)
+        {
+            modEntry.Logger.Log("DV Track Pans loaded succsessfully.");
+            return true;
+        }
+    }
+}
 
 class TrackPan
 {

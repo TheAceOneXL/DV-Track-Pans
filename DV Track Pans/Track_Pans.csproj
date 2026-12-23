@@ -13,6 +13,10 @@
             <HintPath>$(DVManagedPath)\UnityEngine.CoreModule.dll</HintPath>
             <Private>false</Private>
         </Reference>
+          <Reference Include="UnityModManager">
+            <HintPath>$(DVManagedPath)\UnityModManager\UnityModManager.dll</HintPath>
+            <Private>false</Private>
+          </Reference>
     </ItemGroup>
 
 </Project>

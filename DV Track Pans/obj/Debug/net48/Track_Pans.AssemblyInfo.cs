@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DVTrackPans")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a06b80c795f895b703b23daeab38fc433398d36")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a001aab41923cc4b7ba08a9f4ea0e6036e10fb55")]
 [assembly: System.Reflection.AssemblyProductAttribute("DVTrackPans")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DVTrackPans")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

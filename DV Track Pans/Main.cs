@@ -1,25 +1,42 @@
 //this is a test
 //Trackpan test parameters. Location: Track north of SM, the fast bit.
+//classes work by having a base to build objects from. structure and behavoir.
 class TrackPan
 {
-    float panLength = 1200f;
-    float panWidth = 0.47f;
-    float panDepth = 0.18f;
+    float panLength;
+    float panWidth;
+    float panDepth;
 
-    //Water math, calcs estimated water volume and interaction math with scoop
+    //Water math, calcs estimated water volume and interaction math with scoop.
 
-    float panCapacity = panLength * panWidth * panDepth * 1000f;
-    float panWater = panCapacity;
+    float panCapacity;
+    float panWater;
     bool scoopLowered = true;
     bool scoopAbove = false;
     float scoopRate = 300f;
     float trainSpeed = 0f;
     float minScoopSpeed = 7f;
-    float panRefillRate = 15f;
+    float panRefillRate;
     float updateInterval = 0.1f;
     float updateTimer = 0f;
     float activationRange = 500f;
     float playerDistance = 0f;
+
+    // public tells the code info can be used for what ever needs it. think something along the lines of dictionary or somehting.
+    // lets classes go on field trips .
+
+    public TrackPan(float length, float width, float depth, float refillrate)
+    {
+        panLength = length;
+        panWidth = width;
+        panDepth = depth;
+        panRefillRate = refillrate;
+        panCapacity = panLength * panWidth * panDepth * 1000f;
+        panWater = panCapacity;
+    }
+
+    //voids basically tell objects to do work and can call to public for definition on task components.
+    //methods perform tasks, no return info.
 
     void CollectWater(float elapsedTime)
     {
@@ -60,11 +77,9 @@ class TrackPan
             updateTimer = 0f;
         }
     }
+}
 
-    class TrackPan
-    {
-        float panLength = 1200f;
-        float panWidth = 0.47f;
-        float panDepth = 0.18f;
-    }
+class TrackPanMan
+{
+    TrackPan cenHSpd = new TrackPan(1200f, 0.47f, 0.18f, 15f);
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Track_Pans")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d906dee5e50ede135b7d43c69cdf0a4ac56d108")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc886752c32d5df59993f36dd37d26a3bf933be0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Track_Pans")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Track_Pans")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

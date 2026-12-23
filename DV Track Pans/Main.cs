@@ -8,10 +8,29 @@ namespace DVTrackPans
 {
     public static class Main
     {
+        public static Settings settings = new Settings();
+
         public static bool Load(UnityModManager.ModEntry modEntry)
         {
+            modEntry.OnGUI = OnGUI;
+            modEntry.OnSaveGUI = OnSaveGUI;
+            settings = UnityModManager.ModSettings.Load<Settings>(modEntry);
+            GameObject manager = new GameObject("DVTrackPansManager");
+            manager.AddComponent<TrackPanMan>();
+            UnityEngine.Object.DontDestroyOnLoad(manager);
             modEntry.Logger.Log("DV Track Pans loaded succsessfully.");
             return true;
+        }
+
+        //creates debug button in mod manager
+        static void OnGUI(UnityModManager.ModEntry modEntry)
+        {
+            settings.debugEnabled = GUILayout.Toggle(settings.debugEnabled, "Enable debug logging");
+        }
+
+        static void OnSaveGUI(UnityModManager.ModEntry modEntry)
+        {
+            settings.Save(modEntry);
         }
     }
 }
@@ -74,16 +93,20 @@ class TrackPan
     }
 }
 
-class TrackPanMan
+public class TrackPanMan : MonoBehaviour
 {
+    // Central highspeed rail in the middle of the map, if youre looking here you know the one
     TrackPan cenHSpd = new TrackPan(1200f, 0.47f, 0.18f, 15f);
     float updateInterval = 0.1f;
     float updateTimer = 0f;
     float activationRange = 500f;
     float playerDistance = 0f;
+    float debugTimer = 0f;
+    float debugInterval = 30f;
 
     void Update()
     {
+        DebugUpdate();
         if (playerDistance > activationRange)
         {
             updateTimer = 0f;
@@ -95,6 +118,22 @@ class TrackPanMan
             cenHSpd.CollectWater(updateTimer);
             cenHSpd.RefillPan(updateTimer);
             updateTimer = 0f;
+        }
+    }
+
+    void DebugUpdate()
+    {
+        if (!DVTrackPans.Main.settings.debugEnabled)
+        {
+            debugTimer = 0f;
+            return;
+        }
+        //debug interval and writes message to logs showing it's active
+        debugTimer += Time.deltaTime;
+        if (debugTimer >= debugInterval)
+        {
+            Debug.Log("[DVTrackPans] Manager is running.");
+            debugTimer = 0f;
         }
     }
 }

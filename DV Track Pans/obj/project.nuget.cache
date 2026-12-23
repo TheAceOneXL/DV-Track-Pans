@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "ixxLKx4pcAk=",
+  "dgSpecHash": "LOFqEz14UoA=",
   "success": true,
   "projectFilePath": "D:\\VS DV Mods\\DV Track Pans\\DV Track Pans\\Track_Pans.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Vostro\\.nuget\\packages\\netstandard.library.ref\\2.1.0\\netstandard.library.ref.2.1.0.nupkg.sha512"
+    "C:\\Users\\Vostro\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\Vostro\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
   ],
   "logs": []
 }

@@ -1,0 +1,10 @@
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\Track_Pans.csproj.AssemblyReference.cache
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\Track_Pans.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\Track_Pans.AssemblyInfoInputs.cache
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\Track_Pans.AssemblyInfo.cs
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\Track_Pans.csproj.CoreCompileInputs.cache
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\Track_Pans.sourcelink.json
+D:\VS DV Mods\DV Track Pans\DV Track Pans\bin\Debug\net48\DVTrackPans.dll
+D:\VS DV Mods\DV Track Pans\DV Track Pans\bin\Debug\net48\DVTrackPans.pdb
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\DVTrackPans.dll
+D:\VS DV Mods\DV Track Pans\DV Track Pans\obj\Debug\net48\DVTrackPans.pdb

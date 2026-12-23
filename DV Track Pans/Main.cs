@@ -1,6 +1,8 @@
 //this is a test
 //Trackpan test parameters. Location: Track north of SM, the fast bit.
 //classes work by having a base to build objects from. structure and behavoir.
+using UnityEngine;
+
 class TrackPan
 {
     float panLength;

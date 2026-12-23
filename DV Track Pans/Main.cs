@@ -17,20 +17,16 @@ class TrackPan
     float trainSpeed = 0f;
     float minScoopSpeed = 7f;
     float panRefillRate;
-    float updateInterval = 0.1f;
-    float updateTimer = 0f;
-    float activationRange = 500f;
-    float playerDistance = 0f;
 
     // public tells the code info can be used for what ever needs it. think something along the lines of dictionary or somehting.
     // lets classes go on field trips .
 
-    public TrackPan(float length, float width, float depth, float refillrate)
+    public TrackPan(float length, float width, float depth, float refillRate)
     {
         panLength = length;
         panWidth = width;
         panDepth = depth;
-        panRefillRate = refillrate;
+        panRefillRate = refillRate;
         panCapacity = panLength * panWidth * panDepth * 1000f;
         panWater = panCapacity;
     }
@@ -38,7 +34,7 @@ class TrackPan
     //voids basically tell objects to do work and can call to public for definition on task components.
     //methods perform tasks, no return info.
 
-    void CollectWater(float elapsedTime)
+    public void CollectWater(float elapsedTime)
     {
         if (scoopLowered && scoopAbove && panWater > 0f && trainSpeed >= minScoopSpeed)
         {
@@ -50,7 +46,7 @@ class TrackPan
         }
     }
 
-    void RefillPan(float elapsedTime)
+    public void RefillPan(float elapsedTime)
     {
         if (panWater < panCapacity)
         {
@@ -61,6 +57,15 @@ class TrackPan
             }
         }
     }
+}
+
+class TrackPanMan
+{
+    TrackPan cenHSpd = new TrackPan(1200f, 0.47f, 0.18f, 15f);
+    float updateInterval = 0.1f;
+    float updateTimer = 0f;
+    float activationRange = 500f;
+    float playerDistance = 0f;
 
     void Update()
     {
@@ -72,14 +77,9 @@ class TrackPan
         updateTimer += Time.deltaTime;
         if (updateTimer >= updateInterval)
         {
-            CollectWater(updateTimer);
-            RefillPan(updateTimer);
+            cenHSpd.CollectWater(updateTimer);
+            cenHSpd.RefillPan(updateTimer);
             updateTimer = 0f;
         }
     }
-}
-
-class TrackPanMan
-{
-    TrackPan cenHSpd = new TrackPan(1200f, 0.47f, 0.18f, 15f);
 }

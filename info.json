@@ -1,3 +1,9 @@
 {
+  "Id": "DV Track Pans",
+  "Version": "1.0.0",
+  "DisplayName": "DV Track Pans",
+  "Author": "TheAceOneXL",
+  "EntryMethod": "DV Track Pans.Main.Load",
+  "ManagerVersion": "0.33.4",
   "Repository": "https://github.com/TheAceOneXL/DV-Track-Pans/blob/main/repository.json"
 }

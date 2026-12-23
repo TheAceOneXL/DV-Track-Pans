@@ -7,3 +7,4 @@ main features I want to accomplish with this mod
 6. Needs to have a damage system to prevent players from having the scoop down all the time, along with a way to implement a speed zone for too fast or too slow to function along with damaging the the unit itself and the engine (maybe integrating with body damage would be the easiest to implement)
 7. Find a way to focus on future compatability with released engines form other modders, need to be more or less seamless with current and future engines
 8. Needs a version for both double track and base dv, preferably without needing a sperate mod.
+9. Add a setting called "the funny" uses diesel instead of water for pans

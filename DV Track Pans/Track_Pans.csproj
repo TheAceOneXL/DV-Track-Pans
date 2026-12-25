@@ -21,6 +21,10 @@
             <HintPath>$(DVManagedPath)\UnityEngine.IMGUIModule.dll</HintPath>
             <Private>false</Private>
         </Reference>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>$(DVManagedPath)\Assembly-CSharp.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
     </ItemGroup>
 
 </Project>
